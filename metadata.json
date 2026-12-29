@@ -1,0 +1,10 @@
+{
+  "name": "JAWAD VOICE STUDIO",
+  "description": "محطة احترافية محلية لتسجيل الصوت البشري ومعالجته وتنقيته وتفريغه إلى نص مع دعم العربية والدارجة المغربية دون الاعتماد على السحابة.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
